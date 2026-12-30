@@ -41,6 +41,4 @@ We may update this Privacy Policy from time to time if we add new features (such
 ## 8. Contact Us
 If you have any questions or concerns about this Privacy Policy, please contact the developer at:
 
-- **Developer Name:** [Insert Your Name or Studio Name]
-- **Email Address:** [Insert Your Support Email Address]
-- **Website (Optional):** [Insert Your Website URL]
+* **Developer / Publisher:** a.m.b.r.o.s.e@outlook.com
