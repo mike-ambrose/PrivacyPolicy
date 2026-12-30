@@ -36,5 +36,4 @@ We may update this Privacy Policy from time to time (for example, if future upda
 
 If you have any questions about this Privacy Policy, you can contact the developer at:
 
-- **Developer / Studio:** [Your Name or Studio Name]
-- **Email:** [Your Contact Email]
+- **Email:** a.m.b.r.o.s.e@outlook.com
