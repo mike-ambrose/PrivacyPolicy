@@ -38,4 +38,4 @@ The App does not knowingly collect any personal information from anyone, includi
 We may update this Privacy Policy from time to time. Any updates will be reflected by updating the effective date at the top of this document.
 
 ## 9. Contact
-If you have any questions about this Privacy Policy, please contact the developer at: **[your-email@example.com]**
+If you have any questions about this Privacy Policy, please contact the developer at: a.m.b.r.o.s.e@outlook.com
