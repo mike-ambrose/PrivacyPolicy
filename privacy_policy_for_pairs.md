@@ -2,7 +2,7 @@
 
 **Effective Date:** 1 January 2027
 
-**Pairs** ("the App") is developed by **\[Your Name / Developer Name\]** ("we", "us", or "our"). This Privacy Policy explains how the App handles information when you use it on your device.
+**Pairs** ("the App") is developed by Mike Ambrose. This Privacy Policy explains how the App handles information when you use it on your device.
 
 ## 1. Information We Collect
 
@@ -47,7 +47,5 @@ We may update this Privacy Policy from time to time if the App's features change
 ## 7. Contact Us
 
 If you have any questions about this Privacy Policy, please contact us at:
-
-* **Developer:** \[Your Name / Developer Name\]
 
 * **Email:** a.m.b.r.o.s.e@outlook.com
